@@ -1,0 +1,49 @@
+.philosophy-section {
+    padding: 8rem 2rem;
+    background: var(--color-bg-highlight);
+    position: relative;
+    overflow: hidden;
+}
+
+.philosophy-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.philosophy-section h2 {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 3rem;
+    font-weight: 500;
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, var(--color-primary-glow), #4dabf7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.divider {
+    width: 2px;
+    height: 80px;
+    background: linear-gradient(to bottom, transparent, var(--color-primary-dim), transparent);
+    margin: 0 auto 3rem;
+}
+
+.philosophy-text {
+    font-size: 1.25rem;
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .philosophy-section h2 {
+        font-size: 1.8rem;
+    }
+}

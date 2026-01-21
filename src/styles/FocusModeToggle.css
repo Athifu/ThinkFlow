@@ -1,0 +1,66 @@
+.focus-toggle-container {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 200;
+}
+
+.focus-toggle-btn {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-text-main);
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: var(--font-display);
+    font-weight: 500;
+}
+
+.focus-toggle-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.focus-toggle-btn.active {
+    background: var(--color-primary-glow);
+    color: #000;
+    box-shadow: 0 0 20px var(--color-primary-glow);
+}
+
+/* Global Focus Mode Styles */
+body.focus-active {
+    --color-bg-depth: #000000;
+    --color-bg-surface: #050505;
+    --color-text-muted: #333;
+}
+
+body.focus-active .glow-orb {
+    opacity: 0.1;
+    filter: blur(100px);
+}
+
+body.focus-active .nav-links,
+body.focus-active .footer-links,
+body.focus-active .features-header p,
+body.focus-active .philosophy-text,
+body.focus-active .card-icon {
+    opacity: 0.2;
+    transition: opacity 0.5s ease;
+}
+
+body.focus-active .hero-title,
+body.focus-active .bento-card h3 {
+    color: #fff;
+    text-shadow: none;
+    -webkit-text-fill-color: initial;
+}
+
+body.focus-active .bento-card {
+    border-color: #111;
+    background: #050505;
+}

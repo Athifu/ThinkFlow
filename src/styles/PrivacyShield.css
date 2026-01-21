@@ -1,0 +1,108 @@
+.privacy-section {
+    padding: 8rem 2rem;
+    background: var(--color-bg-surface);
+    text-align: center;
+    overflow: hidden;
+}
+
+.privacy-content {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.shield-container {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shield-icon {
+    width: 80px;
+    height: 80px;
+    fill: var(--color-primary-dim);
+    z-index: 2;
+    filter: drop-shadow(0 0 10px rgba(0, 136, 170, 0.5));
+}
+
+.lock-core {
+    fill: #fff;
+    animation: lockBounce 2s infinite ease-in-out;
+}
+
+.shield-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--color-primary-dim);
+    border-radius: 50%;
+    opacity: 0.5;
+    animation: spin 10s linear infinite;
+}
+
+.shield-pulse {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    background: var(--color-primary-dim);
+    border-radius: 50%;
+    opacity: 0;
+    animation: pulseRipple 3s infinite;
+}
+
+@keyframes lockBounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes pulseRipple {
+    0% {
+        transform: translate(-50%, -50%) scale(0.8);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(2);
+        opacity: 0;
+    }
+}
+
+.privacy-section h3 {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.privacy-section p {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin: 0 auto;
+}

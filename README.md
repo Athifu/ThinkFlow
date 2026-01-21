@@ -69,4 +69,4 @@ ThinkFlow is built on the belief that **productivity is a byproduct of clarity**
 
 ---
 
-*Built with ❤️ by [Your Name/Team]*
+*Made ❤️ by Athifu*
